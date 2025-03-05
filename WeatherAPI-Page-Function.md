@@ -134,8 +134,7 @@ public class WeatherService {
 
 <p>Create file "application-local.properties" where application.properties is located and add your API key</p>
 
-<pre><code>
-# Local configuration with sensitive data
+<pre><code># Local configuration with sensitive data
 weather.api.key=PUT API KEY HERE
 </code></pre>
 

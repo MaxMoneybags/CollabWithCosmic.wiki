@@ -132,10 +132,11 @@ public class WeatherService {
 
 <h3>Configuration</h3>
 
-<p>Add your API key to <code>application.properties</code>:</p>
+<p>Create file "application-local.properties" where application.properties is located and add your API key</p>
 
-<pre><code>weather.api.key=your_api_key_here
-weather.api.base-url=https://api.weatherapi.com/v1
+<pre><code>
+# Local configuration with sensitive data
+weather.api.key=PUT API KEY HERE
 </code></pre>
 
 <h2>Common Problems and Solutions</h2>
